@@ -1,0 +1,352 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T04:38:12+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T04:38:12+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001250 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001250 --output ./derivatives bash './code/run.sh' '.' '001250' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001250/draft/dandiset.yaml?versionId=KMLBxYxFG375xLcU8MwdtPgKX5HjEH2J'"...
+2026-12-13T04:38:12+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001250 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-003/sub-003_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-004/sub-004_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-005/sub-005_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001/sub-001_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002/sub-002_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-004-fitted/sub-004-fitted_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-005-fitted/sub-005-fitted_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-003-fitted/sub-003-fitted_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-biophy-summed-traces-reyes/sub-biophy-summed-traces-reyes_ses-006_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-biophy-isolated-traces-reyes/sub-biophy-isolated-traces-reyes_ses-006_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-npx-evoked-sf-40Hz/sub-npx-evoked-sf-40Hz_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-biophy-npx-spont-disconnected/sub-biophy-npx-spont-disconnected_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-biophy-npx-spont-disconnected-fitted/sub-biophy-npx-spont-disconnected-fitted_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-demo-npx-bio-spont/sub-demo-npx-bio-spont_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-demo-npx-bio-evoked/sub-demo-npx-bio-evoked_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-demo-npx-bio-evoked/sub-demo-npx-bio-evoked.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-demo-npx-bio-evoked/sub-demo-npx-bio-evoked_ses-sorting1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-hs.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ks-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ks2-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ks.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ks2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ks25-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ks3-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ks25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-hs-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ks3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ks4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-hs-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-ks2-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-hs.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-ks.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-ks-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-ks2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-ks25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-ks25-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-ks3-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-ks3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-ks4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-hs-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks3-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks2-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks25-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-hs-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks25-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks2-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks3-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-hs-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks2-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks25-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks3-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-004-fitted/sub-004-fitted_ses-hs-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-004-fitted/sub-004-fitted_ses-ks3-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-004-fitted/sub-004-fitted_ses-ks25-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-004-fitted/sub-004-fitted_ses-ks-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-004-fitted/sub-004-fitted_ses-ks2-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-004-fitted/sub-004-fitted_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-005-fitted/sub-005-fitted_ses-hs-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-005-fitted/sub-005-fitted_ses-ks-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-005-fitted/sub-005-fitted_ses-ks2-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-005-fitted/sub-005-fitted_ses-ks25-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-005-fitted/sub-005-fitted_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-005-fitted/sub-005-fitted_ses-ks3-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-s2/sub-mearec-synthetics-s2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-buccino-rep/sub-mearec-synthetics-buccino-rep_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-hs-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks2-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks25-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks3-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-hs.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks3-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks25-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks2-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-hs-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-003-fitted/sub-003-fitted_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-003-fitted/sub-003-fitted_ses-ks3-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-003-fitted/sub-003-fitted_ses-ks25-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-003-fitted/sub-003-fitted_ses-ks2-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-003-fitted/sub-003-fitted_ses-ks-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-003-fitted/sub-003-fitted_ses-hs-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks3-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks25-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks2-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-hs-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-s2/sub-mearec-synthetics-s2_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-s3/sub-mearec-synthetics-s3_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-s4/sub-mearec-synthetics-s4_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-s5/sub-mearec-synthetics-s5_ses-ks4-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ks4-v100-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-001-fitted/sub-001-fitted_ses-ground-truth-v100-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks4-rtx5090-10m.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-002-fitted/sub-002-fitted_ses-tc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-s3/sub-mearec-synthetics-s3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-s4/sub-mearec-synthetics-s4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001250/sub-mearec-synthetics-s5/sub-mearec-synthetics-s5_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 121)
+Registered 121 of 121 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001250 (--missing-file-content=stream, -J 8) ===
+2026-12-13 04:38:20,054 [    INFO] Validating 121 files
+2026-12-13 04:38:31,140 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:38:31,641 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:38:31,678 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:38:31,740 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:38:32,007 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:38:32,060 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:38:32,105 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:38:33,039 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:38:33,216 [    INFO] [1/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:38:33,287 [    INFO] [2/121] sub-mearec-synthetics-s2/sub-mearec-synthetics-s2_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:38:33,365 [    INFO] [3/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks-10m.nwb: 2 issues
+2026-12-13 04:38:33,496 [    INFO] [4/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks25-10m.nwb: 2 issues
+2026-12-13 04:38:33,563 [    INFO] [5/121] sub-biophy-npx-spont-disconnected-fitted/sub-biophy-npx-spont-disconnected-fitted_ecephys.nwb: 2 issues
+2026-12-13 04:38:33,582 [    INFO] [6/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks3-10m.nwb: 1 issue
+2026-12-13 04:38:34,814 [    INFO] [7/121] sub-mearec-synthetics-s2/sub-mearec-synthetics-s2_ecephys.nwb: 2 issues
+2026-12-13 04:38:35,483 [    INFO] [8/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ecephys.nwb: 1 issue
+2026-12-13 04:38:36,476 [    INFO] [9/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-13 04:38:37,069 [    INFO] [10/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks2-10m.nwb: 2 issues
+2026-12-13 04:38:37,631 [    INFO] [11/121] sub-demo-npx-bio-spont/sub-demo-npx-bio-spont_ecephys.nwb: 1 issue
+2026-12-13 04:38:38,722 [    INFO] [12/121] sub-002-fitted/sub-002-fitted_ses-hs.nwb: 1 issue
+2026-12-13 04:38:39,720 [    INFO] [13/121] sub-002-fitted/sub-002-fitted_ses-ks3.nwb: 2 issues
+2026-12-13 04:38:39,964 [    INFO] [14/121] sub-002-fitted/sub-002-fitted_ses-ks-10m.nwb: 2 issues
+2026-12-13 04:38:40,164 [    INFO] [15/121] sub-002-fitted/sub-002-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:38:41,520 [    INFO] [16/121] sub-002-fitted/sub-002-fitted_ses-ks3-10m.nwb: 2 issues
+2026-12-13 04:38:41,693 [    INFO] [17/121] sub-002-fitted/sub-002-fitted_ses-ks4.nwb: 1 issue
+2026-12-13 04:38:42,123 [    INFO] [18/121] sub-002-fitted/sub-002-fitted_ecephys.nwb: 1 issue
+2026-12-13 04:38:42,424 [    INFO] [19/121] sub-002-fitted/sub-002-fitted_ses-ks25.nwb: 2 issues
+2026-12-13 04:38:43,524 [    INFO] [20/121] sub-002-fitted/sub-002-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-13 04:38:44,139 [    INFO] [21/121] sub-002-fitted/sub-002-fitted_ses-ks.nwb: 2 issues
+2026-12-13 04:38:44,626 [    INFO] [22/121] sub-002-fitted/sub-002-fitted_ses-tc.nwb: 1 issue
+2026-12-13 04:38:44,678 [    INFO] [23/121] sub-002-fitted/sub-002-fitted_ses-ks25-10m.nwb: 2 issues
+2026-12-13 04:38:45,175 [    INFO] [24/121] sub-002-fitted/sub-002-fitted_ses-ks2-10m.nwb: 2 issues
+2026-12-13 04:38:48,090 [    INFO] [25/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-hs-10m.nwb: 1 issue
+2026-12-13 04:38:48,358 [    INFO] [26/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks25-10m.nwb: 1 issue
+2026-12-13 04:38:48,417 [    INFO] [27/121] sub-002-fitted/sub-002-fitted_ses-ks2.nwb: 2 issues
+2026-12-13 04:38:48,587 [    INFO] [28/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ecephys.nwb: OK
+2026-12-13 04:38:48,744 [    INFO] [29/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks-10m.nwb: 2 issues
+2026-12-13 04:38:48,998 [    INFO] [30/121] sub-mearec-synthetics-s5/sub-mearec-synthetics-s5_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:38:49,054 [    INFO] [31/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:38:49,551 [    INFO] [32/121] sub-mearec-synthetics-s5/sub-mearec-synthetics-s5_ecephys.nwb: 2 issues
+2026-12-13 04:38:51,413 [    INFO] [33/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks3-10m.nwb: 2 issues
+2026-12-13 04:38:51,868 [    INFO] [34/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks2-10m.nwb: 1 issue
+2026-12-13 04:38:52,921 [    INFO] [35/121] sub-004-fitted/sub-004-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-13 04:38:53,044 [    INFO] [36/121] sub-biophy-isolated-traces-reyes/sub-biophy-isolated-traces-reyes_ses-006_ecephys.nwb: 1 issue
+2026-12-13 04:38:53,383 [    INFO] [37/121] sub-004-fitted/sub-004-fitted_ses-ks3-10m.nwb: 1 issue
+2026-12-13 04:38:53,778 [    INFO] [38/121] sub-mearec-synthetics-s4/sub-mearec-synthetics-s4_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:38:53,886 [    INFO] [39/121] sub-004-fitted/sub-004-fitted_ecephys.nwb: 1 issue
+2026-12-13 04:38:54,323 [    INFO] [40/121] sub-mearec-synthetics-s4/sub-mearec-synthetics-s4_ecephys.nwb: 2 issues
+2026-12-13 04:38:54,671 [    INFO] [41/121] sub-004-fitted/sub-004-fitted_ses-ks25-10m.nwb: 1 issue
+2026-12-13 04:38:55,129 [    INFO] [42/121] sub-004-fitted/sub-004-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:38:56,497 [    INFO] [43/121] sub-004-fitted/sub-004-fitted_ses-ks2-10m.nwb: 1 issue
+2026-12-13 04:38:57,771 [    INFO] [44/121] sub-004-fitted/sub-004-fitted_ses-ks-10m.nwb: 1 issue
+2026-12-13 04:38:57,852 [    INFO] [45/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks2-10m.nwb: 1 issue
+2026-12-13 04:38:58,312 [    INFO] [46/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks3-10m.nwb: 2 issues
+2026-12-13 04:38:58,321 [    INFO] [47/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ecephys.nwb: OK
+2026-12-13 04:38:58,338 [    INFO] [48/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:38:58,362 [    INFO] [49/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks-10m.nwb: 2 issues
+2026-12-13 04:38:58,564 [    INFO] [50/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks25-10m.nwb: 1 issue
+2026-12-13 04:38:59,510 [    INFO] [51/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-hs-10m.nwb: 1 issue
+2026-12-13 04:39:00,477 [    INFO] [52/121] sub-demo-npx-bio-evoked/sub-demo-npx-bio-evoked.nwb: 1 issue
+2026-12-13 04:39:00,746 [    INFO] [53/121] sub-demo-npx-bio-evoked/sub-demo-npx-bio-evoked_ses-sorting1.nwb: 1 issue
+2026-12-13 04:39:01,313 [    INFO] [54/121] sub-003/sub-003_ecephys.nwb: 1 issue
+2026-12-13 04:39:02,122 [    INFO] [55/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-hs-10m.nwb: 1 issue
+2026-12-13 04:39:02,314 [    INFO] [56/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:39:02,711 [    INFO] [57/121] sub-demo-npx-bio-evoked/sub-demo-npx-bio-evoked_ecephys.nwb: 1 issue
+2026-12-13 04:39:02,945 [    INFO] [58/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks3-10m.nwb: 1 issue
+2026-12-13 04:39:04,780 [    INFO] [59/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks2-10m.nwb: 2 issues
+2026-12-13 04:39:04,821 [    INFO] [60/121] sub-001/sub-001_ecephys.nwb: 1 issue
+2026-12-13 04:39:05,257 [    INFO] [61/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks25-10m.nwb: 1 issue
+2026-12-13 04:39:05,482 [    INFO] [62/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks-10m.nwb: 2 issues
+2026-12-13 04:39:06,271 [    INFO] [63/121] sub-005-fitted/sub-005-fitted_ses-ks-10m.nwb: 2 issues
+2026-12-13 04:39:06,615 [    INFO] [64/121] sub-mearec-synthetics-buccino-rep/sub-mearec-synthetics-buccino-rep_ecephys.nwb: 2 issues
+2026-12-13 04:39:07,942 [    INFO] [65/121] sub-005-fitted/sub-005-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-13 04:39:08,351 [    INFO] [66/121] sub-005-fitted/sub-005-fitted_ses-ks25-10m.nwb: 2 issues
+2026-12-13 04:39:08,681 [    INFO] [67/121] sub-005-fitted/sub-005-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:39:08,787 [    INFO] [68/121] sub-005-fitted/sub-005-fitted_ses-ks3-10m.nwb: 2 issues
+2026-12-13 04:39:08,916 [    INFO] [69/121] sub-005-fitted/sub-005-fitted_ses-ks2-10m.nwb: 2 issues
+2026-12-13 04:39:09,314 [    INFO] [70/121] sub-005-fitted/sub-005-fitted_ecephys.nwb: 1 issue
+2026-12-13 04:39:09,518 [    INFO] [71/121] sub-001-fitted/sub-001-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:39:10,491 [    INFO] [72/121] sub-001-fitted/sub-001-fitted_ses-ks4.nwb: 1 issue
+2026-12-13 04:39:11,343 [    INFO] [73/121] sub-001-fitted/sub-001-fitted_ses-ks3-10m.nwb: 2 issues
+2026-12-13 04:39:11,969 [    INFO] [74/121] sub-001-fitted/sub-001-fitted_ses-ks25-10m.nwb: 2 issues
+2026-12-13 04:39:12,021 [    INFO] [75/121] sub-001-fitted/sub-001-fitted_ses-ks2.nwb: 2 issues
+2026-12-13 04:39:12,713 [    INFO] [76/121] sub-001-fitted/sub-001-fitted_ses-hs.nwb: 1 issue
+2026-12-13 04:39:12,851 [    INFO] [77/121] sub-001-fitted/sub-001-fitted_ses-ks4-v100-10m.nwb: 1 issue
+2026-12-13 04:39:13,933 [    INFO] [78/121] sub-001-fitted/sub-001-fitted_ses-ks3.nwb: 2 issues
+2026-12-13 04:39:14,080 [    INFO] [79/121] sub-001-fitted/sub-001-fitted_ecephys.nwb: 1 issue
+2026-12-13 04:39:14,288 [    INFO] [80/121] sub-001-fitted/sub-001-fitted_ses-ks-10m.nwb: 2 issues
+2026-12-13 04:39:15,067 [    INFO] [81/121] sub-001-fitted/sub-001-fitted_ses-ks.nwb: 2 issues
+2026-12-13 04:39:15,713 [    INFO] [82/121] sub-001-fitted/sub-001-fitted_ses-ground-truth-v100-10m.nwb: 1 issue
+2026-12-13 04:39:15,782 [    INFO] [83/121] sub-001-fitted/sub-001-fitted_ses-ks25.nwb: 2 issues
+2026-12-13 04:39:16,074 [    INFO] [84/121] sub-001-fitted/sub-001-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-13 04:39:16,484 [    INFO] [85/121] sub-001-fitted/sub-001-fitted_ses-ks2-10m.nwb: 2 issues
+2026-12-13 04:39:17,886 [    INFO] [86/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks3.nwb: 2 issues
+2026-12-13 04:39:17,914 [    INFO] [87/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks2.nwb: 1 issue
+2026-12-13 04:39:18,589 [    INFO] [88/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks.nwb: 2 issues
+2026-12-13 04:39:18,972 [    INFO] [89/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks-10m.nwb: 2 issues
+2026-12-13 04:39:18,973 [    INFO] [90/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-hs-10m.nwb: 1 issue
+2026-12-13 04:39:19,342 [    INFO] [91/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:39:19,766 [    INFO] [92/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ecephys.nwb: OK
+2026-12-13 04:39:20,377 [    INFO] [93/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks25-10m.nwb: 1 issue
+2026-12-13 04:39:21,203 [    INFO] [94/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks4-rtx5090-10m.nwb: 1 issue
+2026-12-13 04:39:21,433 [    INFO] [95/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-hs.nwb: 1 issue
+2026-12-13 04:39:21,979 [    INFO] [96/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks3-10m.nwb: 2 issues
+2026-12-13 04:39:22,200 [    INFO] [97/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks25.nwb: 1 issue
+2026-12-13 04:39:23,050 [    INFO] [98/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks4.nwb: 1 issue
+2026-12-13 04:39:23,490 [    INFO] [99/121] sub-004/sub-004_ecephys.nwb: 1 issue
+2026-12-13 04:39:23,574 [    INFO] [100/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks2-10m.nwb: 1 issue
+2026-12-13 04:39:24,284 [    INFO] [101/121] sub-005/sub-005_ecephys.nwb: 1 issue
+2026-12-13 04:39:24,530 [    INFO] [102/121] sub-biophy-summed-traces-reyes/sub-biophy-summed-traces-reyes_ses-006_ecephys.nwb: 1 issue
+2026-12-13 04:39:26,666 [    INFO] [103/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-hs-10m.nwb: 1 issue
+2026-12-13 04:39:26,747 [    INFO] [104/121] sub-mearec-synthetics-s3/sub-mearec-synthetics-s3_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:39:27,475 [    INFO] [105/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:39:27,698 [    INFO] [106/121] sub-biophy-npx-spont-disconnected/sub-biophy-npx-spont-disconnected_ecephys.nwb: 2 issues
+2026-12-13 04:39:27,798 [    INFO] [107/121] sub-npx-evoked-sf-40Hz/sub-npx-evoked-sf-40Hz_ecephys.nwb: 1 issue
+2026-12-13 04:39:27,881 [    INFO] [108/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ecephys.nwb: OK
+2026-12-13 04:39:28,053 [    INFO] [109/121] sub-mearec-synthetics-s3/sub-mearec-synthetics-s3_ecephys.nwb: 2 issues
+2026-12-13 04:39:28,755 [    INFO] [110/121] sub-002/sub-002_ecephys.nwb: 1 issue
+2026-12-13 04:39:29,910 [    INFO] [111/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks2-10m.nwb: 1 issue
+2026-12-13 04:39:31,393 [    INFO] [112/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks25-10m.nwb: 1 issue
+2026-12-13 04:39:31,451 [    INFO] [113/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks-10m.nwb: 1 issue
+2026-12-13 04:39:32,017 [    INFO] [114/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks3-10m.nwb: 2 issues
+2026-12-13 04:39:32,376 [    INFO] [115/121] sub-003-fitted/sub-003-fitted_ses-ks25-10m.nwb: 2 issues
+2026-12-13 04:39:32,411 [    INFO] [116/121] sub-003-fitted/sub-003-fitted_ses-ks2-10m.nwb: 2 issues
+2026-12-13 04:39:32,428 [    INFO] [117/121] sub-003-fitted/sub-003-fitted_ses-ks-10m.nwb: 2 issues
+2026-12-13 04:39:32,728 [    INFO] [118/121] sub-003-fitted/sub-003-fitted_ecephys.nwb: 1 issue
+2026-12-13 04:39:33,158 [    INFO] [119/121] sub-003-fitted/sub-003-fitted_ses-ks3-10m.nwb: 2 issues
+2026-12-13 04:39:33,988 [    INFO] [120/121] sub-003-fitted/sub-003-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-13 04:39:34,722 [    INFO] [121/121] sub-003-fitted/sub-003-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-13 04:39:35,982 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 283
+By severity:
+  ERROR: 38
+  WARNING: 124
+  INFO: 121
+By validator:
+  nwbinspector: 162
+  dandi: 121
+By standard:
+  N/A: 162
+  DANDI-LAYOUT: 121
+2026-12-13 04:39:35,983 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.38.17Z-3938.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-13 04:39:36,610 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.39.36Z-31550.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001250/001250/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001250/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T04:39:41+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001250 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001250 --output ./derivatives bash './code/run.sh' '.' '001250' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001250/draft/dandiset.yaml?versionId=KMLBxYxFG375xLcU8MwdtPgKX5HjEH2J'
+Log files location: ./logs/duct_
+Wall Clock Time: 88.271 sec
+Memory Peak Usage (RSS): 2.7 GB
+Memory Average Usage (RSS): 1.9 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 286.9 GB
+Memory Peak Percentage: 15.30%
+Memory Average Percentage: 10.66%
+CPU Peak Usage: 484.80%
+Average CPU Usage: 177.67%
+
