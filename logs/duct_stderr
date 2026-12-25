@@ -1,0 +1,154 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-25 14:13:36,224 [    INFO] Validating 121 files
+2026-12-25 14:13:45,510 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:13:45,680 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:13:45,979 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:13:46,060 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:13:46,192 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:13:46,357 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:13:46,372 [    INFO] [1/121] sub-005-fitted/sub-005-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:13:46,555 [    INFO] [2/121] sub-005-fitted/sub-005-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-25 14:13:46,760 [    INFO] [3/121] sub-005-fitted/sub-005-fitted_ses-ks-10m.nwb: 2 issues
+2026-12-25 14:13:46,823 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:13:46,846 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:13:46,885 [    INFO] [4/121] sub-005-fitted/sub-005-fitted_ses-ks3-10m.nwb: 2 issues
+2026-12-25 14:13:47,186 [    INFO] [5/121] sub-005-fitted/sub-005-fitted_ses-ks2-10m.nwb: 2 issues
+2026-12-25 14:13:47,270 [    INFO] [6/121] sub-005-fitted/sub-005-fitted_ses-ks25-10m.nwb: 2 issues
+2026-12-25 14:13:47,424 [    INFO] [7/121] sub-biophy-summed-traces-reyes/sub-biophy-summed-traces-reyes_ses-006_ecephys.nwb: 1 issue
+2026-12-25 14:13:47,958 [    INFO] [8/121] sub-005-fitted/sub-005-fitted_ecephys.nwb: 1 issue
+2026-12-25 14:13:49,490 [    INFO] [9/121] sub-mearec-synthetics-s5/sub-mearec-synthetics-s5_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:13:49,584 [    INFO] [10/121] sub-demo-npx-bio-evoked/sub-demo-npx-bio-evoked.nwb: 1 issue
+2026-12-25 14:13:49,671 [    INFO] [11/121] sub-005/sub-005_ecephys.nwb: 1 issue
+2026-12-25 14:13:49,815 [    INFO] [12/121] sub-mearec-synthetics-s5/sub-mearec-synthetics-s5_ecephys.nwb: 2 issues
+2026-12-25 14:13:49,883 [    INFO] [13/121] sub-demo-npx-bio-evoked/sub-demo-npx-bio-evoked_ses-sorting1.nwb: 1 issue
+2026-12-25 14:13:49,939 [    INFO] [14/121] sub-demo-npx-bio-evoked/sub-demo-npx-bio-evoked_ecephys.nwb: 1 issue
+2026-12-25 14:13:50,961 [    INFO] [15/121] sub-demo-npx-bio-spont/sub-demo-npx-bio-spont_ecephys.nwb: 1 issue
+2026-12-25 14:13:51,466 [    INFO] [16/121] sub-mearec-synthetics-s2/sub-mearec-synthetics-s2_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:13:52,388 [    INFO] [17/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-hs-10m.nwb: 1 issue
+2026-12-25 14:13:52,714 [    INFO] [18/121] sub-003/sub-003_ecephys.nwb: 1 issue
+2026-12-25 14:13:52,771 [    INFO] [19/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ecephys.nwb: OK
+2026-12-25 14:13:52,865 [    INFO] [20/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks2-10m.nwb: 1 issue
+2026-12-25 14:13:53,089 [    INFO] [21/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks3-10m.nwb: 2 issues
+2026-12-25 14:13:53,394 [    INFO] [22/121] sub-biophy-npx-spont-disconnected-fitted/sub-biophy-npx-spont-disconnected-fitted_ecephys.nwb: 2 issues
+2026-12-25 14:13:53,416 [    INFO] [23/121] sub-mearec-synthetics-s2/sub-mearec-synthetics-s2_ecephys.nwb: 2 issues
+2026-12-25 14:13:54,008 [    INFO] [24/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks25-10m.nwb: 1 issue
+2026-12-25 14:13:54,765 [    INFO] [25/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:13:55,999 [    INFO] [26/121] sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ses-ks-10m.nwb: 2 issues
+2026-12-25 14:13:56,320 [    INFO] [27/121] sub-002-fitted/sub-002-fitted_ses-ks25.nwb: 2 issues
+2026-12-25 14:13:56,384 [    INFO] [28/121] sub-002-fitted/sub-002-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-25 14:13:56,448 [    INFO] [29/121] sub-002-fitted/sub-002-fitted_ses-ks2-10m.nwb: 2 issues
+2026-12-25 14:13:56,483 [    INFO] [30/121] sub-002-fitted/sub-002-fitted_ses-ks.nwb: 2 issues
+2026-12-25 14:13:56,612 [    INFO] [31/121] sub-002-fitted/sub-002-fitted_ses-ks25-10m.nwb: 2 issues
+2026-12-25 14:13:57,110 [    INFO] [32/121] sub-002-fitted/sub-002-fitted_ses-ks4.nwb: 1 issue
+2026-12-25 14:13:58,084 [    INFO] [33/121] sub-002-fitted/sub-002-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:13:58,518 [    INFO] [34/121] sub-002-fitted/sub-002-fitted_ses-hs.nwb: 1 issue
+2026-12-25 14:13:59,103 [    INFO] [35/121] sub-002-fitted/sub-002-fitted_ses-ks3-10m.nwb: 2 issues
+2026-12-25 14:13:59,705 [    INFO] [36/121] sub-002-fitted/sub-002-fitted_ses-ks3.nwb: 2 issues
+2026-12-25 14:13:59,746 [    INFO] [37/121] sub-002-fitted/sub-002-fitted_ses-ks2.nwb: 2 issues
+2026-12-25 14:14:00,225 [    INFO] [38/121] sub-002-fitted/sub-002-fitted_ses-ks-10m.nwb: 2 issues
+2026-12-25 14:14:00,721 [    INFO] [39/121] sub-002-fitted/sub-002-fitted_ecephys.nwb: 1 issue
+2026-12-25 14:14:01,001 [    INFO] [40/121] sub-mearec-synthetics-s3/sub-mearec-synthetics-s3_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:14:01,609 [    INFO] [41/121] sub-mearec-synthetics-buccino-rep/sub-mearec-synthetics-buccino-rep_ecephys.nwb: 2 issues
+2026-12-25 14:14:02,198 [    INFO] [42/121] sub-mearec-synthetics-s3/sub-mearec-synthetics-s3_ecephys.nwb: 2 issues
+2026-12-25 14:14:02,404 [    INFO] [43/121] sub-002-fitted/sub-002-fitted_ses-tc.nwb: 1 issue
+2026-12-25 14:14:03,877 [    INFO] [44/121] sub-npx-evoked-sf-40Hz/sub-npx-evoked-sf-40Hz_ecephys.nwb: 1 issue
+2026-12-25 14:14:05,152 [    INFO] [45/121] sub-004/sub-004_ecephys.nwb: 1 issue
+2026-12-25 14:14:05,345 [    INFO] [46/121] sub-001-fitted/sub-001-fitted_ses-ks2-10m.nwb: 2 issues
+2026-12-25 14:14:05,404 [    INFO] [47/121] sub-001-fitted/sub-001-fitted_ses-ks.nwb: 2 issues
+2026-12-25 14:14:05,409 [    INFO] [48/121] sub-001-fitted/sub-001-fitted_ses-ks25-10m.nwb: 2 issues
+2026-12-25 14:14:05,543 [    INFO] [49/121] sub-001-fitted/sub-001-fitted_ses-ks25.nwb: 2 issues
+2026-12-25 14:14:05,715 [    INFO] [50/121] sub-001-fitted/sub-001-fitted_ses-ks3.nwb: 2 issues
+2026-12-25 14:14:06,130 [    INFO] [51/121] sub-biophy-npx-spont-disconnected/sub-biophy-npx-spont-disconnected_ecephys.nwb: 2 issues
+2026-12-25 14:14:06,233 [    INFO] [52/121] sub-001-fitted/sub-001-fitted_ses-ks4-v100-10m.nwb: 1 issue
+2026-12-25 14:14:07,380 [    INFO] [53/121] sub-001-fitted/sub-001-fitted_ses-ground-truth-v100-10m.nwb: 1 issue
+2026-12-25 14:14:08,672 [    INFO] [54/121] sub-001-fitted/sub-001-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-25 14:14:08,685 [    INFO] [55/121] sub-001-fitted/sub-001-fitted_ses-ks4.nwb: 1 issue
+2026-12-25 14:14:08,754 [    INFO] [56/121] sub-001-fitted/sub-001-fitted_ses-ks3-10m.nwb: 2 issues
+2026-12-25 14:14:08,755 [    INFO] [57/121] sub-001-fitted/sub-001-fitted_ses-hs.nwb: 1 issue
+2026-12-25 14:14:09,036 [    INFO] [58/121] sub-001-fitted/sub-001-fitted_ses-ks2.nwb: 2 issues
+2026-12-25 14:14:09,238 [    INFO] [59/121] sub-001-fitted/sub-001-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:14:09,581 [    INFO] [60/121] sub-001-fitted/sub-001-fitted_ecephys.nwb: 1 issue
+2026-12-25 14:14:10,100 [    INFO] [61/121] sub-001-fitted/sub-001-fitted_ses-ks-10m.nwb: 2 issues
+2026-12-25 14:14:10,786 [    INFO] [62/121] sub-003-fitted/sub-003-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-25 14:14:10,955 [    INFO] [63/121] sub-003-fitted/sub-003-fitted_ses-ks2-10m.nwb: 2 issues
+2026-12-25 14:14:11,341 [    INFO] [64/121] sub-003-fitted/sub-003-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:14:11,380 [    INFO] [65/121] sub-003-fitted/sub-003-fitted_ecephys.nwb: 1 issue
+2026-12-25 14:14:12,105 [    INFO] [66/121] sub-003-fitted/sub-003-fitted_ses-ks-10m.nwb: 2 issues
+2026-12-25 14:14:12,114 [    INFO] [67/121] sub-003-fitted/sub-003-fitted_ses-ks3-10m.nwb: 2 issues
+2026-12-25 14:14:12,396 [    INFO] [68/121] sub-003-fitted/sub-003-fitted_ses-ks25-10m.nwb: 2 issues
+2026-12-25 14:14:12,752 [    INFO] [69/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks-10m.nwb: 2 issues
+2026-12-25 14:14:13,085 [    INFO] [70/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:14:13,405 [    INFO] [71/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ecephys.nwb: OK
+2026-12-25 14:14:13,904 [    INFO] [72/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks3-10m.nwb: 2 issues
+2026-12-25 14:14:14,076 [    INFO] [73/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks25-10m.nwb: 1 issue
+2026-12-25 14:14:14,418 [    INFO] [74/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-hs-10m.nwb: 1 issue
+2026-12-25 14:14:14,679 [    INFO] [75/121] sub-biophy-isolated-traces-reyes/sub-biophy-isolated-traces-reyes_ses-006_ecephys.nwb: 1 issue
+2026-12-25 14:14:14,837 [    INFO] [76/121] sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks2-10m.nwb: 1 issue
+2026-12-25 14:14:14,992 [    INFO] [77/121] sub-004-fitted/sub-004-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-25 14:14:15,322 [    INFO] [78/121] sub-004-fitted/sub-004-fitted_ses-ks-10m.nwb: 1 issue
+2026-12-25 14:14:15,738 [    INFO] [79/121] sub-004-fitted/sub-004-fitted_ses-ks3-10m.nwb: 1 issue
+2026-12-25 14:14:16,261 [    INFO] [80/121] sub-004-fitted/sub-004-fitted_ses-ks25-10m.nwb: 1 issue
+2026-12-25 14:14:16,365 [    INFO] [81/121] sub-004-fitted/sub-004-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:14:17,098 [    INFO] [82/121] sub-004-fitted/sub-004-fitted_ecephys.nwb: 1 issue
+2026-12-25 14:14:17,205 [    INFO] [83/121] sub-004-fitted/sub-004-fitted_ses-ks2-10m.nwb: 1 issue
+2026-12-25 14:14:18,306 [    INFO] [84/121] sub-mearec-synthetics-s4/sub-mearec-synthetics-s4_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:14:18,663 [    INFO] [85/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:14:18,687 [    INFO] [86/121] sub-mearec-synthetics-s4/sub-mearec-synthetics-s4_ecephys.nwb: 2 issues
+2026-12-25 14:14:18,850 [    INFO] [87/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks-10m.nwb: 2 issues
+2026-12-25 14:14:19,146 [    INFO] [88/121] sub-001/sub-001_ecephys.nwb: 1 issue
+2026-12-25 14:14:19,586 [    INFO] [89/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-hs-10m.nwb: 1 issue
+2026-12-25 14:14:19,853 [    INFO] [90/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks25-10m.nwb: 1 issue
+2026-12-25 14:14:20,088 [    INFO] [91/121] sub-002/sub-002_ecephys.nwb: 1 issue
+2026-12-25 14:14:20,613 [    INFO] [92/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks3-10m.nwb: 1 issue
+2026-12-25 14:14:21,754 [    INFO] [93/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-hs-10m.nwb: 1 issue
+2026-12-25 14:14:22,087 [    INFO] [94/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks25-10m.nwb: 1 issue
+2026-12-25 14:14:22,441 [    INFO] [95/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks-10m.nwb: 1 issue
+2026-12-25 14:14:22,474 [    INFO] [96/121] sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks2-10m.nwb: 2 issues
+2026-12-25 14:14:22,724 [    INFO] [97/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ecephys.nwb: OK
+2026-12-25 14:14:22,894 [    INFO] [98/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks3-10m.nwb: 2 issues
+2026-12-25 14:14:22,923 [    INFO] [99/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks2-10m.nwb: 1 issue
+2026-12-25 14:14:22,936 [    INFO] [100/121] sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:14:24,253 [    INFO] [101/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks3-10m.nwb: 1 issue
+2026-12-25 14:14:24,966 [    INFO] [102/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:14:25,029 [    INFO] [103/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks-10m.nwb: 2 issues
+2026-12-25 14:14:25,105 [    INFO] [104/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks2-10m.nwb: 2 issues
+2026-12-25 14:14:25,469 [    INFO] [105/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-hs-10m.nwb: 1 issue
+2026-12-25 14:14:25,484 [    INFO] [106/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks25-10m.nwb: 2 issues
+2026-12-25 14:14:25,572 [    INFO] [107/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks4-10m.nwb: 1 issue
+2026-12-25 14:14:26,366 [    INFO] [108/121] sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ecephys.nwb: 1 issue
+2026-12-25 14:14:26,542 [    INFO] [109/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks25.nwb: 1 issue
+2026-12-25 14:14:27,889 [    INFO] [110/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks2-10m.nwb: 1 issue
+2026-12-25 14:14:27,911 [    INFO] [111/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks.nwb: 2 issues
+2026-12-25 14:14:28,548 [    INFO] [112/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-hs-10m.nwb: 1 issue
+2026-12-25 14:14:28,938 [    INFO] [113/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks4-rtx5090-10m.nwb: 1 issue
+2026-12-25 14:14:29,083 [    INFO] [114/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks3.nwb: 2 issues
+2026-12-25 14:14:29,131 [    INFO] [115/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks3-10m.nwb: 2 issues
+2026-12-25 14:14:29,393 [    INFO] [116/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks2.nwb: 1 issue
+2026-12-25 14:14:29,554 [    INFO] [117/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks-10m.nwb: 2 issues
+2026-12-25 14:14:30,174 [    INFO] [118/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ecephys.nwb: OK
+2026-12-25 14:14:30,494 [    INFO] [119/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks4.nwb: 1 issue
+2026-12-25 14:14:30,853 [    INFO] [120/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks25-10m.nwb: 1 issue
+2026-12-25 14:14:31,136 [    INFO] [121/121] sub-vivo-marques-smith/sub-vivo-marques-smith_ses-hs.nwb: 1 issue
+2026-12-25 14:14:32,334 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 283
+By severity:
+  ERROR: 38
+  WARNING: 124
+  INFO: 121
+By validator:
+  nwbinspector: 162
+  dandi: 121
+By standard:
+  N/A: 162
+  DANDI-LAYOUT: 121
+2026-12-25 14:14:32,334 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.13.34Z-3814.log
+2026-12-25 14:14:32,985 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.14.32Z-31327.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
